@@ -19,16 +19,13 @@
         <img src="images/profile.jpg" alt="professional photo of Elshaday Alem " title="Elshaday Alem" width="200"
             height="200">
         <p> A Software Enginerring student who is interested in development </p>
-        <button type="button"
-onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-<dialog id="hireDialog">
-<h2>Available for internships</h2>
-<p>I am available for internships and freelance web projects and can start immediatly.</p>
-<p><a href="#contact">Send me a message</a> or <a href="Files/cv.pdf"
-download>download my CV</a> </p>
-<button type="button"
-onclick="document.getElementById('hireDialog').close()">Close</button>
-</dialog>
+        <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+        <dialog id="hireDialog">
+            <h2>Available for internships</h2>
+            <p>I am available for internships and freelance web projects and can start immediatly.</p>
+            <p><a href="#contact">Send me a message</a> or <a href="Files/cv.pdf" download>download my CV</a> </p>
+            <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+        </dialog>
 
         <nav>
             <a href="#about">About</a> |
@@ -43,7 +40,9 @@ onclick="document.getElementById('hireDialog').close()">Close</button>
     <main>
         <section id="about">
             <h2>About me</h2>
-            <p>I am a 3 <sup>rd </sup> <em>Software engineering</em> student at <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>. I <strong>really</strong> enjoy building
+            <p>I am a 3 <sup>rd </sup> <em>Software engineering</em> student at <abbr
+                    title="Addis Ababa Science and Technology University">AASTU</abbr>. I <strong>really</strong> enjoy
+                building
                 websites and solving problems with code. my short term goal is to <mark>become a system engineer</mark>
             </p>
             <p>languages I've used: <b><abbr title="javascript">js</abbr> <i>(mern, next)</i>, python, cpp,</b></p>
@@ -54,27 +53,23 @@ onclick="document.getElementById('hireDialog').close()">Close</button>
                 Your browser does not support the audio element.
             </audio>
             <p>My favourite tag is &lt;main&gt;, because it tells the browser
-where the important content is &amp; helps screen readers.</p>
+                where the important content is &amp; helps screen readers.</p>
         </section>
         <aside id="inspiration">
 
-            <h2 id="inspiration"> what inspires me </h2>
+            <h2> what inspires me </h2>
             <blockquote>"Nothing is impossible, the word itself says 'I'm possible'!" — Audrey Hepburn</blockquote>
             <p>my highschool teacher always says <q>practice makes perfect</q> whenever his students think about giving
                 up abt something </p>
             <p>book I am currently reading: <cite>dark matter</cite> by blake crouch</p>
             <h3>A talk I recommend</h3>
-<iframe 
-    src="https://www.youtube.com/embed/q01E63DwN1c"
-    width="560" 
-    height="315"
-    title="YouTube video: The Art of Believing in Yourself Motivational Speech"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
-</iframe>
+            <iframe src="https://www.youtube.com/embed/q01E63DwN1c" width="560" height="315"
+                title="YouTube video: The Art of Believing in Yourself Motivational Speech"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
         </aside>
         <section id="skills">
-            <h2 id="skills">skills</h2>
+            <h2 >skills</h2>
             <ul>
                 <li>Programming Languages
                     <ul type="square">
@@ -97,25 +92,24 @@ where the important content is &amp; helps screen readers.</p>
                     </ul>
                 </li>
             </ul>
-<h3>Skill Levels</h3>
-<p>
-<label for="lvl-js">JavaScript</label>
-<meter id="lvl-js" value="0.8" min="0" max="1">80%</meter>
-</p>
-<p>
-<label for="lvl-python">Python</label>
-<meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-</p>
-<p>
-<label for="lvl-cpp">lvl-cpp</label>
-<meter id="lvl-cpp" value="0.7" min="0" max="1">70%</meter>
-</p>
-<p>
-<label for="lvl-java">Java</label>
-<meter id="lvl-java" value="0.2" min="0" max="1" low="0.3" high="0.7"
-optimum="1">20%</meter>
-</p>
-<canvas id="skillsChart" width="300" height="150" style="border: 1px solid #ddd;"></canvas>
+            <h3>Skill Levels</h3>
+            <p>
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.8" min="0" max="1">80%</meter>
+            </p>
+            <p>
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+            </p>
+            <p>
+                <label for="lvl-cpp">lvl-cpp</label>
+                <meter id="lvl-cpp" value="0.7" min="0" max="1">70%</meter>
+            </p>
+            <p>
+                <label for="lvl-java">Java</label>
+                <meter id="lvl-java" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+            </p>
+            <canvas id="skillsChart" width="300" height="150" style="border: 1px solid #ddd;"></canvas>
             <h3>My Learning Roadmap</h3>
             <ol type="1">
                 <li>Java</li>
@@ -162,10 +156,12 @@ optimum="1">20%</meter>
             <h2>education </h2>
             <h3>BSc in Software Engineering</h3>
             <p>Addis Ababa Science and Technology University,
-<time datetime="2023-09">September 2023</time> – present</p>
-<label for="degree">Degree progress:</label>
-<progress id="degree" value="40" max="100">40%</progress> 40%
-</p>
+                <time datetime="2023-09">September 2023</time> – present
+            </p>
+            <p>
+            <label for="degree">Degree progress:</label>
+            <progress id="degree" value="40" max="100">40%</progress> 40%
+            </p>
             <table border="1" cellpadding="8" cellspacing="0">
                 <caption>Academic Record — BSc in Software Engineering</caption>
                 <thead>
@@ -325,6 +321,7 @@ optimum="1">20%</meter>
                     <legend>Your Message</legend>
                     <label for="reason">Reason for contacting me:</label>
                     <select id="reason" name="reason" required>
+                        <option value="" disabled selected> Select a reason </option>
                         <optgroup label="Work">
                             <option value="internship">Internship offer</option>
                             <option value="freelance">Freelance project</option>
@@ -351,7 +348,10 @@ optimum="1">20%</meter>
                     alem-671228256</a></p>
             <p><a href="files/cv.pdf" download>Download my CV (PDF)</a></p>
             <h3>Where I study</h3>
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7883.789974390047!2d38.80543921593056!3d8.88935491451486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793795932289!5m2!1sen!2set" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7883.789974390047!2d38.80543921593056!3d8.88935491451486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793795932289!5m2!1sen!2set"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
         </section>
     </main>
@@ -359,54 +359,54 @@ optimum="1">20%</meter>
         <p>&copy; 2026 Elshaday Alem. All rights reserved.</p>
     </footer>
     <script>
-const canvas = document.getElementById('logo');
-const ctx = canvas.getContext('2d');
-ctx.fillStyle = "#F4C2C2";
-ctx.fillRect(0, 0, 120, 120);
-ctx.beginPath();
-ctx.arc(60, 60, 45, 0, 2 * Math.PI);
-ctx.fillStyle = "white";
-ctx.fill();
-ctx.fillStyle = "#F4C2C2";
-ctx.font = "bold 36px Arial";
-ctx.textAlign = "center";
-ctx.textBaseline = "middle";
-ctx.fillText("EA", 60, 62);
+        const canvas = document.getElementById('logo');
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = "#F4C2C2";
+        ctx.fillRect(0, 0, 120, 120);
+        ctx.beginPath();
+        ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+        ctx.fillStyle = "white";
+        ctx.fill();
+        ctx.fillStyle = "#F4C2C2";
+        ctx.font = "bold 36px Arial";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText("EA", 60, 62);
 
-//for the skills 
-const chartCanvas = document.getElementById('skillsChart');
-const chartCtx = chartCanvas.getContext('2d');
-const skills = [
-  { name: "JavaScript", val: parseFloat(document.getElementById('lvl-js').value) },
-  { name: "Python",     val: parseFloat(document.getElementById('lvl-python').value) },
-  { name: "C++",        val: parseFloat(document.getElementById('lvl-cpp').value) },
-  { name: "Java",       val: parseFloat(document.getElementById('lvl-java').value) }
-];
-const maxBarHeight = 120; 
-const baselineY = 130;    
-const barWidth = 45;      
-const gap = 20;           
-const startX = 25;        
-chartCtx.beginPath();
-chartCtx.moveTo(10, baselineY);
-chartCtx.lineTo(290, baselineY);
-chartCtx.strokeStyle = "#ccc";
-chartCtx.stroke();
-chartCtx.font = "12px Arial";
-chartCtx.textAlign = "center";
-chartCtx.textBaseline = "top";
-skills.forEach((skill, index) => {
-  const x = startX + index * (barWidth + gap);
-  const height = skill.val * maxBarHeight; 
-  const y = baselineY - height;           
-  chartCtx.fillStyle = "#F4C2C2"; 
-  chartCtx.fillRect(x, y, barWidth, height);
-  chartCtx.fillStyle = "#555";
-  chartCtx.fillText(Math.round(skill.val * 100) + "%", x + barWidth / 2, y - 14);
-  chartCtx.fillStyle = "#333";
-  chartCtx.fillText(skill.name, x + barWidth / 2, baselineY + 5);
-});
-</script>
+        //for the skills 
+        const chartCanvas = document.getElementById('skillsChart');
+        const chartCtx = chartCanvas.getContext('2d');
+        const skills = [
+            { name: "JavaScript", val: parseFloat(document.getElementById('lvl-js').value) },
+            { name: "Python", val: parseFloat(document.getElementById('lvl-python').value) },
+            { name: "C++", val: parseFloat(document.getElementById('lvl-cpp').value) },
+            { name: "Java", val: parseFloat(document.getElementById('lvl-java').value) }
+        ];
+        const maxBarHeight = 120;
+        const baselineY = 130;
+        const barWidth = 45;
+        const gap = 20;
+        const startX = 25;
+        chartCtx.beginPath();
+        chartCtx.moveTo(10, baselineY);
+        chartCtx.lineTo(290, baselineY);
+        chartCtx.strokeStyle = "#ccc";
+        chartCtx.stroke();
+        chartCtx.font = "12px Arial";
+        chartCtx.textAlign = "center";
+        chartCtx.textBaseline = "top";
+        skills.forEach((skill, index) => {
+            const x = startX + index * (barWidth + gap);
+            const height = skill.val * maxBarHeight;
+            const y = baselineY - height;
+            chartCtx.fillStyle = "#F4C2C2";
+            chartCtx.fillRect(x, y, barWidth, height);
+            chartCtx.fillStyle = "#555";
+            chartCtx.fillText(Math.round(skill.val * 100) + "%", x + barWidth / 2, y - 14);
+            chartCtx.fillStyle = "#333";
+            chartCtx.fillText(skill.name, x + barWidth / 2, baselineY + 5);
+        });
+    </script>
 </body>
 
 </html>
