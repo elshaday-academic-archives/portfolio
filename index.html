@@ -14,6 +14,7 @@
 
 <body>
     <header>
+        <canvas id="logo" width="120" height="120">Elshaday Alem logo</canvas>
         <h1>Elshaday Alem</h1>
         <img src="images/profile.jpg" alt="professional photo of Elshaday Alem " title="Elshaday Alem" width="200"
             height="200">
@@ -114,7 +115,7 @@ where the important content is &amp; helps screen readers.</p>
 <meter id="lvl-java" value="0.2" min="0" max="1" low="0.3" high="0.7"
 optimum="1">20%</meter>
 </p>
-
+<canvas id="skillsChart" width="300" height="150" style="border: 1px solid #ddd;"></canvas>
             <h3>My Learning Roadmap</h3>
             <ol type="1">
                 <li>Java</li>
@@ -357,6 +358,55 @@ optimum="1">20%</meter>
     <footer>
         <p>&copy; 2026 Elshaday Alem. All rights reserved.</p>
     </footer>
+    <script>
+const canvas = document.getElementById('logo');
+const ctx = canvas.getContext('2d');
+ctx.fillStyle = "#F4C2C2";
+ctx.fillRect(0, 0, 120, 120);
+ctx.beginPath();
+ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+ctx.fillStyle = "white";
+ctx.fill();
+ctx.fillStyle = "#F4C2C2";
+ctx.font = "bold 36px Arial";
+ctx.textAlign = "center";
+ctx.textBaseline = "middle";
+ctx.fillText("EA", 60, 62);
+
+//for the skills 
+const chartCanvas = document.getElementById('skillsChart');
+const chartCtx = chartCanvas.getContext('2d');
+const skills = [
+  { name: "JavaScript", val: parseFloat(document.getElementById('lvl-js').value) },
+  { name: "Python",     val: parseFloat(document.getElementById('lvl-python').value) },
+  { name: "C++",        val: parseFloat(document.getElementById('lvl-cpp').value) },
+  { name: "Java",       val: parseFloat(document.getElementById('lvl-java').value) }
+];
+const maxBarHeight = 120; 
+const baselineY = 130;    
+const barWidth = 45;      
+const gap = 20;           
+const startX = 25;        
+chartCtx.beginPath();
+chartCtx.moveTo(10, baselineY);
+chartCtx.lineTo(290, baselineY);
+chartCtx.strokeStyle = "#ccc";
+chartCtx.stroke();
+chartCtx.font = "12px Arial";
+chartCtx.textAlign = "center";
+chartCtx.textBaseline = "top";
+skills.forEach((skill, index) => {
+  const x = startX + index * (barWidth + gap);
+  const height = skill.val * maxBarHeight; 
+  const y = baselineY - height;           
+  chartCtx.fillStyle = "#F4C2C2"; 
+  chartCtx.fillRect(x, y, barWidth, height);
+  chartCtx.fillStyle = "#555";
+  chartCtx.fillText(Math.round(skill.val * 100) + "%", x + barWidth / 2, y - 14);
+  chartCtx.fillStyle = "#333";
+  chartCtx.fillText(skill.name, x + barWidth / 2, baselineY + 5);
+});
+</script>
 </body>
 
 </html>
