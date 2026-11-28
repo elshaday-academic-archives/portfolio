@@ -22,7 +22,7 @@ rel="stylesheet">
         <h1>Elshaday Alem</h1>
         <img src="images/profile.jpg" alt="professional photo of Elshaday Alem " title="Elshaday Alem" width="200"
             height="200">
-        <p> A Software Enginerring student who is interested in development </p>
+        <p class="tagline"> A Software Enginerring student who is interested in development </p>
         <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
         <dialog id="hireDialog">
             <h2>Available for internships</h2>
@@ -135,18 +135,18 @@ rel="stylesheet">
 
         <section id="projects">
             <h2>projects</h2>
-            <article>
+            <article class="card">
                 <h3>portfolio website</h3>
                 <img src="images/portfolio.png" alt="Screenshot of my portfolio website" width="400" height="250">
                 <p>A website that show who i am </p>
             </article>
-            <article>
+            <article class="card">
                 <h3>imposter for us</h3>
                 <img src="images/imposter_for_us.jpg"
                     alt="Screenshot of the logo of the website/game called imposter for us" width="400" height="250">
                 <p>An ethiopian version of the game imposter </p>
             </article>
-            <article>
+            <article class="card">
                 <h3>my first program</h3>
                 <p>The first code i ever wrote was <code>fd 100</code>.
                     Later I made this square:</p>
@@ -341,8 +341,8 @@ rel="stylesheet">
                     <label for="message">Message:</label><br>
                     <textarea id="message" name="message" rows="6" cols="40" required></textarea>
                 </fieldset>
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear</button>
+                <button type="submit" class="btn">Send Message</button>
+                <button type="reset" class="btn btn-secondary">Clear</button>
             </form>
             <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
             <p>Email: <a href="mailto:alemelshaday036@gmail.com">alemelshaday036@gmail.com</a></p>
