@@ -2,7 +2,7 @@
 Portfolio stylesheet — Elshaday Alem
 ========================================== */
 /* Palette
-Primary ##F4C2C2
+Primary #F4C2C2
 Dark #22313f (text)
 Accent #EDBECA
 Light #f4f6f9 (page background)
@@ -19,7 +19,9 @@ body {
     line-height: 1.6;
 }
 
-h1, h2, h3{
+h1,
+h2,
+h3 {
     color: #F4C2C2;
     text-align: center;
     font-weight: 600;
@@ -32,14 +34,14 @@ h1, h2, h3{
 h2 {
     color: rgb(244, 194, 194);
     text-transform: uppercase;
-letter-spacing: 2px;
-font-weight: 600;
-font-size: 1.8rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-size: 1.8rem;
 }
 
 h3 {
     color: hsl(0°, 69%, 86%);
-      font-size: 1.2rem;
+    font-size: 1.2rem;
 }
 
 mark {
@@ -48,51 +50,144 @@ mark {
 
 
 a {
-color: #EDBECA;
-text-decoration: none;
+    color: #EDBECA;
+    text-decoration: none;
 }
 
 blockquote {
-font-size: 1.2em; 
-font-style: italic;
+    font-size: 1.2em;
+    font-style: italic;
 }
-code, pre {
-font-family: 'Courier New', monospace;
+
+code,
+pre {
+    font-family: 'Courier New', monospace;
 }
+
 .tagline {
-text-align: center;
-font-size: 1.2rem;
-color: #5a6b7d;
-letter-spacing: 1px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #5a6b7d;
+    letter-spacing: 1px;
 }
+
 .btn {
-background-color: #F4C2C2;
-color: white;
-font-family: inherit;
-font-size: 1rem;
-border: none;
-cursor: pointer;
+    background-color: #F4C2C2;
+    color: white;
+    font-family: inherit;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
 }
+
 .btn-secondary {
-background-color: #5a6b7d;
+    background-color: #5a6b7d;
 }
+
+.btn:hover {
+background-color: #f8558c;
+}
+.btn-secondary:hover {
+background-color: #eb475d;
+}
+
 .card {
-background-color: white;
+    background-color: white;
+    transition: background-color 0.2s ease;
 }
+.card:hover {
+  background-color: #e8eef5;
+}
+
 #contact {
-background-color: #e8eef6;
+    background-color: #e8eef6;
 }
+
 nav a {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.card>p {
+    color: #5a6b7d;
+}
+
+h2+p {
+    font-size: 1.1rem;
+}
+
+legend~label {
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #F4C2C2;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+a[href^="https"]::after {
+    content: " ↗";
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
+a[href$=".html"]:not(nav a)::after {
+  content: " →";
+}
+h2::before {
+    content: "// ";
+    color: hsl(37, 91%, 55%);
+}
+
+h2+p::first-line {
+    font-weight: 600;
+}
+
+a:link {
+    color: #F4C2C2;
+}
+
+a:visited {
+    color: #e09595;
+}
+
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b03a2e;
+}
+ol li:first-child {
 font-weight: 600;
-text-transform: uppercase;
-font-size: 0.9rem;
 }
-.card > p {
-color: #5a6b7d;
-}
-h2 + p {
-font-size: 1.1rem;
-}
-legend ~ label {
-font-weight: 600;
+tbody tr:nth-child(even) {
+background-color: #eef2f7;
 }
