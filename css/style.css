@@ -1,11 +1,58 @@
 /* ==========================================
 Portfolio stylesheet — Elshaday Alem
 ========================================== */
-/* ---------- Base ---------- */
-body {
-background-color: #f4f6f9; /* very light grey-blue */
-font-family: Arial, sans-serif;
+/* Palette
+Primary ##F4C2C2
+Dark #22313f (text)
+Accent #EDBECA
+Light #f4f6f9 (page background)
+*/
+html {
+    font-size: 16px;
 }
+
+body {
+    background-color: #f4f6f9;
+    color: #22313f;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
 h1 {
-color: orange; /* test colour,*/
+    color: #F4C2C2;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    font-size: 6vw;
+}
+
+h2 {
+    color: rgb(244, 194, 194);
+    text-transform: uppercase;
+letter-spacing: 2px;
+font-weight: 600;
+font-size: 1.8rem;
+}
+
+h3 {
+    color: hsl(0°, 69%, 86%);
+      font-size: 1.2rem;
+}
+
+mark {
+    background-color: rgba(245, 166, 35, 0.35);
+}
+
+
+a {
+color: #f4f6f9;
+text-decoration: none;
+}
+blockquote {
+font-size: 1.2em; 
+font-style: italic;
+}
+code, pre {
+font-family: 'Courier New', monospace;
 }
