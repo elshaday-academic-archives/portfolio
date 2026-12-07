@@ -331,3 +331,12 @@ color: #e4e9f0;
 padding: 1rem;
 overflow: auto;
 }
+
+/*lab 22*/
+body > nav {
+position: sticky;
+top: 0;
+background-color: #550b11;
+text-align: center;
+padding: 0.5rem;
+}
