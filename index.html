@@ -9,15 +9,13 @@
     <meta name="keywords" content="Elshaday Alem, portfolio, software engineering, system engineer, HTML">
     <meta name="author" content="Elshaday Alem">
     <title>Elshaday Alem's portfolio</title>
-    <link
-href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
-rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
 </head>
 
 <body>
-    <header>
+    <header id="top">
         <canvas id="logo" width="120" height="120">Elshaday Alem logo</canvas>
         <h1>Elshaday Alem</h1>
         <img src="images/profile.jpg" alt="professional photo of Elshaday Alem " title="Elshaday Alem" width="200"
@@ -31,17 +29,17 @@ rel="stylesheet">
             <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
         </dialog>
 
-      
+
     </header>
-      <nav>
-            <a href="#about">About</a> 
-            <a href="#inspiration">inspiration</a> 
-            <a href="#skills">Skills</a> 
-            <a href="#projects">Projects</a> 
-            <a href="#education">Education</a> 
-            <a href="#contact">Contact</a> 
-            <a href="projects.html">All Projects</a>
-        </nav>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#inspiration">inspiration</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="projects.html">All Projects</a>
+    </nav>
     <main>
         <section id="about">
             <h2>About me</h2>
@@ -74,7 +72,7 @@ rel="stylesheet">
             </iframe>
         </aside>
         <section id="skills">
-            <h2 >skills</h2>
+            <h2>skills</h2>
             <ul>
                 <li>Programming Languages
                     <ul>
@@ -164,8 +162,8 @@ rel="stylesheet">
                 <time datetime="2023-09">September 2023</time> – present
             </p>
             <p>
-            <label for="degree">Degree progress:</label>
-            <progress id="degree" value="40" max="100">40%</progress> 40%
+                <label for="degree">Degree progress:</label>
+                <progress id="degree" value="40" max="100">40%</progress> 40%
             </p>
             <table>
                 <caption>Academic Record — BSc in Software Engineering</caption>
@@ -413,6 +411,7 @@ rel="stylesheet">
             chartCtx.fillText(skill.name, x + barWidth / 2, baselineY + 5);
         });
     </script>
+    <a href="#top" class="back-to-top">↑ Top</a>
 </body>
-</html>
 
+</html>
