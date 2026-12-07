@@ -389,3 +389,25 @@ text-align: center;
 nav a:hover{
     top:-3px;
 }
+
+/*lab 23*/
+header {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+gap: 2rem;
+}
+#logo,
+header img {
+margin: 0;
+}
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+text-align: left;
+}
+.hero-text h1 {
+margin: 0 0 0.5rem;
+}
