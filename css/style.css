@@ -40,6 +40,7 @@ Light #f4f6f9 (page background)
 --code-text: #e4e9f0;
 --sticky-nav-bg: #550b11;
 --pill-text: #f0f2f4;
+--radius: 0.5rem;
 /*general styling*/
 * {
     box-sizing: border-box;
@@ -126,10 +127,12 @@ pre {
     font-size: 1rem;
     border: none;
     cursor: pointer;
+    border-radius: var(--radius);
 }
 
 .btn-secondary {
     background-color: var(--btn-secondary-bg);
+    border-radius: var(--radius);
 }
 
 .btn:hover {
@@ -147,6 +150,7 @@ pre {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
     border: 1px solid var(--card-border);
+    border-radius: var(--radius);
 }
 
 .card:hover {
@@ -471,6 +475,7 @@ a.back-to-top {
     background-color: var(--white);
     border: 1px solid var(--card-border);
     text-align: center;
+    border-radius: var(--radius);
 }
 
 nav a:hover {
@@ -530,6 +535,7 @@ footer p {
     padding: 0.4rem 0.8rem;
     background-color: var(--white);
     border: 1px solid var(--card-border);
+    border-radius: var(--radius);
 }
 
 .skills p {
