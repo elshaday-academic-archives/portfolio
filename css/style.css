@@ -438,3 +438,22 @@ padding: 0.4rem 0.8rem;
 background-color: white;
 border: 1px solid #d5dde8;
 }
+.skills p {
+  display: flex;
+  align-items: center;
+  gap: 1rem; 
+  margin-bottom: 0.5rem;
+}
+
+.skills label {
+  min-width: 90px;
+}
+/*lab 24*/
+.project-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 1.5rem;
+}
+.project-grid .card {
+margin: 0;
+}
