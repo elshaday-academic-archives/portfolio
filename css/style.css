@@ -60,7 +60,7 @@ html {
 body {
     margin: 0;
     background-color: var(--bg);
-    color: var(--dark,);
+    color: var(--text);
     font-family: 'cursive', ui-sans-serif, ui-rounded;
     font-size: 1rem;
     line-height: 1.6;
@@ -633,4 +633,78 @@ font-size: 0.8rem;
 footer {
 flex-direction: column;
 }
+}
+@media (prefers-color-scheme: dark) {
+:root {
+--primary: #ff758f; 
+--text: #f7edf0;
+--muted: #c9aeb6;
+--bg: #180d12;
+--surface: #26141d;
+--border: #472535;
+
+--overlay: rgba(24, 13, 18, 0.9);
+--glow: #4d2433;
+}
+mark {color: var(--text);
+}
+aside {
+        background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%);
+    }
+
+    .card {
+        background-color: var(--surface);
+        border-color: var(--border);
+    }
+
+    .card:hover {
+        background-color: var(--border);
+    }
+    table {
+        background-color: var(--surface);
+        border-color: var(--border);
+    }
+
+    th,
+    td {
+        border-color: var(--border);
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: var(--bg);
+    }
+
+    #contact {
+        background-image: linear-gradient(var(--overlay), var(--overlay)),
+            url("../images/contact-bg.jpg");
+    }
+    .card>p {
+        color: var(--muted);
+    }
+
+    input[type="date"],
+    input[type="date"]::-webkit-datetime-edit,
+    input[type="date"]::-webkit-datetime-edit-fields-wrapper,
+    input[type="date"]::-webkit-datetime-edit-text,
+    input[type="date"]::-webkit-datetime-edit-month-field,
+    input[type="date"]::-webkit-datetime-edit-day-field,
+    input[type="date"]::-webkit-datetime-edit-year-field,
+    input[type=date]::-webkit-calendar-picker-indicator,
+    
+    select,
+    select option {
+        color: var(--text);
+        background-color: var(--surface);
+    }
+    
+    .contact-links p {
+        background-color: var(--surface);
+        border-color: var(--border);
+        color: var(--text);
+    }
+    .thanks-box {
+        background-color: var(--surface);
+        color: var(--text);
+        border-color: var(--border);
+    }
 }
