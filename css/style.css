@@ -9,8 +9,9 @@ Light #f4f6f9 (page background)
 */
 /*general styling*/
 * {
-box-sizing: border-box;
+    box-sizing: border-box;
 }
+
 html {
     font-size: 16px;
 }
@@ -23,6 +24,7 @@ body {
     font-size: 1rem;
     line-height: 1.6;
 }
+
 /* for headings*/
 h1,
 h2,
@@ -47,6 +49,7 @@ h3 {
     color: hsl(0°, 69%, 86%);
     font-size: 1.2rem;
 }
+
 /*for the html stylings*/
 mark {
     background-color: rgba(245, 166, 35, 0.35);
@@ -74,9 +77,10 @@ pre {
     color: #5a6b7d;
     letter-spacing: 1px;
 }
+
 /*buttons*/
 .btn {
-    background-color:#e95d87;
+    background-color: #e95d87;
     color: white;
     font-family: inherit;
     font-size: 1rem;
@@ -89,41 +93,44 @@ pre {
 }
 
 .btn:hover {
-background-color: #eb475d;
+    background-color: #eb475d;
 }
+
 .btn-secondary:hover {
-background-color: #eb475d;
+    background-color: #eb475d;
 }
+
 /*for the cards*/
 .card {
     background-color: white;
     transition: background-color 0.2s ease;
     padding: 1rem 1.5rem;
-margin: 1rem 0;
-border: 1px solid #d5dde8;
+    margin: 1rem 0;
+    border: 1px solid #d5dde8;
 }
+
 .card:hover {
-  background-color: #e8eef5;
+    background-color: #e8eef5;
 }
 
 #contact {
     background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
-0.88)),
-url("../images/contact-bg.jpg");
-background-size: cover;
-background-position: center;
-background-attachment: fixed;
+                0.88)),
+        url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 nav a {
     font-weight: 600;
     text-transform: uppercase;
     font-size: 0.9rem;
-  
-display: inline-block;
-padding: 0.5rem 1rem;
-margin: 0.25rem;
-border: 2px solid #f8558c;
+
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #f8558c;
 
 }
 
@@ -134,6 +141,7 @@ border: 2px solid #f8558c;
 h2+p {
     font-size: 1.1rem;
 }
+
 /*for the forms*/
 legend~label {
     font-weight: 600;
@@ -149,6 +157,7 @@ textarea {
     font-family: inherit;
     font-size: 1rem;
 }
+
 /*for the links and abbriviations*/
 abbr[title] {
     cursor: help;
@@ -175,9 +184,11 @@ a[href^="tel"]::before {
 a[download]::before {
     content: "⬇ ";
 }
+
 a[href$=".html"]:not(nav a)::after {
-  content: " →";
+    content: " →";
 }
+
 h2::before {
     content: "<3 ";
     color: #f55656;
@@ -203,257 +214,319 @@ a:hover {
 a:active {
     color: #b03a2e;
 }
+
 ol li:first-child {
-font-weight: 600;
+    font-weight: 600;
 }
+
 tbody tr:nth-child(even) {
-background-color: #eef2f7;
+    background-color: #eef2f7;
 }
+
 /*for the main section*/
 main {
-max-width: 900px;
-margin: 0 auto;
-padding: 0 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
 }
+
 header {
-text-align: center;
-padding: 2rem 1rem;
-background-image: url("../images/pattern.png"),
-linear-gradient(135deg, #f55656, #690c0c);
-color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    background-image: url("../images/pattern.png"),
+        linear-gradient(135deg, #f55656, #690c0c);
+    color: white;
 }
+
 header h1 {
-color: white;
+    color: white;
 }
+
 header .tagline {
-color: rgba(255, 255, 255, 0.85); 
+    color: rgba(255, 255, 255, 0.85);
 }
+
 header nav a:link,
 header nav a:visited {
-color: white; 
-border-color: rgba(255, 255, 255, 0.6);
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
 }
+
 header nav a:hover {
-background-color: rgba(255, 255, 255, 0.15);
+    background-color: rgba(255, 255, 255, 0.15);
 }
+
 header .btn {
-background-color: #f55656;
-color: #ffffff;
+    background-color: #f55656;
+    color: #ffffff;
 }
+
 footer {
-text-align: center;
-padding: 1.5rem 1rem;
-margin-top: 3rem;
-background-color: #352222;
-color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+    background-color: #352222;
+    color: rgba(255, 255, 255, 0.8);
 }
+
 #logo,
 header img {
-display: block;
-margin: 0 auto 1rem;
+    display: block;
+    margin: 0 auto 1rem;
 }
+
 header img {
-border: 4px solid white;
-border-radius: 50%; /* rounds the corners into a circle */
+    border: 4px solid white;
+    border-radius: 50%;
+    /* rounds the corners into a circle */
 }
+
 label[for^="lvl"] {
-display: inline-block;
-width: 7rem;
+    display: inline-block;
+    width: 7rem;
 }
+
 section,
 aside {
-margin: 2rem 0;
-padding: 1.5rem;
+    margin: 2rem 0;
+    padding: 1.5rem;
 }
+
 aside {
-border-left: 6px solid hsl(345, 98%, 49%);
-background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+    border-left: 6px solid hsl(345, 98%, 49%);
+    background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
 }
+
 .card img,
 video {
-display: block;
-max-width: 100%;
-height: auto; 
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
+
 iframe {
-display: block;
-max-width: 100%; 
+    display: block;
+    max-width: 100%;
 }
+
 .btn {
-padding: 0.6rem 1.2rem;
-margin: 0.5rem 0.25rem 0 0;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
 }
 
 table {
-border-collapse: collapse; 
-margin: 1rem 0;
-background-color: white;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background-color: white;
 }
+
 th,
 td {
-border: 1px solid #c5d0de; 
-padding: 0.5rem 0.75rem; 
+    border: 1px solid #c5d0de;
+    padding: 0.5rem 0.75rem;
 }
+
 caption {
-font-weight: 600;
-padding: 0.5rem;
+    font-weight: 600;
+    padding: 0.5rem;
 }
+
 ul ul {
-list-style-type: square; 
+    list-style-type: square;
 }
+
 dialog::backdrop {
-background-color: rgba(11, 45, 85, 0.6); /* blue-tinted dimming */
+    background-color: rgba(11, 45, 85, 0.6);
+    /* blue-tinted dimming */
 }
+
 .card img {
-opacity: 0.85;
+    opacity: 0.85;
 }
+
 .card:hover img {
-opacity: 1;
+    opacity: 1;
 }
+
 /*lab 21*/
 .screenshot {
-float: left;
-width: 45%;
-margin: 0 1.5rem 1rem 0; 
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
 }
 
 .card h3,
 .card details {
-clear: both; 
+    clear: both;
 }
+
 .card {
-overflow: auto; 
+    overflow: auto;
 }
 
 pre {
-background-color: #22313f;
-color: #e4e9f0;
-padding: 1rem;
-overflow: auto;
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
 }
 
 /*lab 22*/
-body > nav {
-position: sticky;
-top: 0;
-background-color: #550b11;
-text-align: center;
-padding: 0.5rem;
+body>nav {
+    position: sticky;
+    top: 0;
+    background-color: #550b11;
+    text-align: center;
+    padding: 0.5rem;
 }
+
 a.back-to-top {
-position: fixed;
-bottom: 1.5rem;
-right: 1.5rem;
-background-color: hsl(345, 98%, 49%);
-color: #f0f2f4;
-padding: 0.5rem 1rem;
-font-weight: 600;
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: hsl(345, 98%, 49%);
+    color: #f0f2f4;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
 }
+
 .card {
-position: relative;
+    position: relative;
 }
+
 .badge {
-position: absolute;
-top: 0.75rem;
-right: 0.75rem;
-background-color: hsl(345, 98%, 49%);
-color: #f0f2f4;
-font-size: 0.75rem;
-padding: 0.2rem 0.6rem;
-border-radius: 1rem;
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: hsl(345, 98%, 49%);
+    color: #f0f2f4;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
 }
-body > nav {
-z-index: 100;
+
+body>nav {
+    z-index: 100;
 }
+
 a.back-to-top {
-z-index: 100;
+    z-index: 100;
 }
 
 .thanks-page {
-position: relative;
-min-height: 60vh; /* 60% of the window height */
-}
-.thanks-box {
-position: relative;
-top: 50%;
-left: 50%;
-transform: translate(-50%, -50%);
-width: 90%;
-max-width: 420px;
-padding: 2rem;
-background-color: white;
-border: 1px solid #d5dde8;
-text-align: center;
+    position: relative;
+    min-height: 60vh;
+    /* 60% of the window height */
 }
 
-nav a:hover{
-    top:-3px;
+.thanks-box {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+    text-align: center;
+}
+
+nav a:hover {
+    top: -3px;
 }
 
 /*lab 23*/
 header {
-display: flex;
-flex-direction: row;
-flex-wrap: wrap;
-justify-content: center;
-align-items: center;
-gap: 2rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
 }
+
 #logo,
 header img {
-margin: 0;
+    margin: 0;
 }
+
 .hero-text,
 .hero-text h1,
 .hero-text .tagline {
-text-align: left;
-}
-.hero-text h1 {
-margin: 0 0 0.5rem;
+    text-align: left;
 }
 
-body > nav {
-display: flex;
-flex-flow: row wrap; 
-justify-content: center;
+.hero-text h1 {
+    margin: 0 0 0.5rem;
 }
+
+body>nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
 footer {
-display: flex;
-flex-wrap: wrap;
-justify-content: space-between; 
-align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
 }
+
 footer p {
-margin: 0.25rem 0;
+    margin: 0.25rem 0;
 }
 
 .contact-links {
-display: flex;
-flex-wrap: wrap;
-gap: 0.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
 }
+
 .contact-links p {
-margin: 0;
-padding: 0.4rem 0.8rem;
-background-color: white;
-border: 1px solid #d5dde8;
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
 }
+
 .skills p {
-  display: flex;
-  align-items: center;
-  gap: 1rem; 
-  margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
 }
 
 .skills label {
-  min-width: 90px;
+    min-width: 90px;
 }
+
 /*lab 24*/
 .project-grid {
-display: grid;
-grid-template-columns: repeat(3, 1fr);
-gap: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
 }
+
 .project-grid .card {
-margin: 0;
+    margin: 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+}
+.toolsgrid{
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: rem;
+    row-gap: 1rem;
+}
+dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 1rem;
 }

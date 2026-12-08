@@ -74,6 +74,7 @@
         </aside>
         <section id="skills" class="skills">
             <h2>skills</h2>
+            <div class="skills-grid">
             <ul>
                 <li>Programming Languages
                     <ul>
@@ -106,7 +107,7 @@
                 <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
             </p>
             <p>
-                <label for="lvl-cpp">lvl-cpp</label>
+                <label for="lvl-cpp">cpp</label>
                 <meter id="lvl-cpp" value="0.7" min="0" max="1">70%</meter>
             </p>
             <p>
@@ -114,6 +115,7 @@
                 <meter id="lvl-java" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
             </p>
             <canvas id="skillsChart" width="300" height="150" style="border: 1px solid #ddd;"></canvas>
+            <div>
             <h3>My Learning Roadmap</h3>
             <ol type="1">
                 <li>Java</li>
@@ -122,6 +124,11 @@
                 <li>system design and architecture</li>
                 <li>Devops</li>
             </ol>
+            </div>
+            </div>
+              
+            <div class="toolsgrid">
+          
             <h3>Tools I Use</h3>
             <dl>
                 <dt>VS Code</dt>
@@ -131,6 +138,8 @@
                 <dt>Git and GitHub</dt>
                 <dd>as a version control</dd>
             </dl>
+            </div>
+            
         </section>
 
         <section id="projects">
@@ -319,7 +328,7 @@
                     <input type="file" id="brief" name="brief">
                     <br><br>
                     <label for="colour">Preferred website colour:</label>
-                    <input type="color" id="colour" name="colour" value="#1f5fa8">
+                    <input type="color" id="colour" name="colour" value="#f55656">
                     <br><br>
                     <label for="rating">How much do you like my portfolio? (1–10)</label>
                     <input type="range" id="rating" name="rating" min="1" max="10" value="7">
